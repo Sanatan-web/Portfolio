@@ -85,7 +85,7 @@
   #ms#ms .ms-head{min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
   #ms#ms .ms-eyebrow{font-size:8px;letter-spacing:1.4px}
   #ms#ms h1{margin:10px auto 0;font-size:clamp(24px,7vw,30px);line-height:1.08}
-  #ms#ms .ms-cards{min-height:0;display:grid;grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr);align-items:stretch;gap:2px;width:100%}   /* the 3D picture fades in at its top edge, so a small gap already reads as space */
+  #ms#ms .ms-cards{min-height:0;display:grid;grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr);align-items:stretch;gap:16px;width:100%}   /* 16px between the two options */
   #ms#ms .ms-card{min-height:0;gap:6px;justify-content:center}
   #ms#ms .ms-prev{flex:1 1 0;width:70%;height:auto;min-height:0;aspect-ratio:auto;margin:0}   /* the picture takes what its half of the 55% leaves after name and button */
   #ms#ms .ms-prev canvas{position:absolute;inset:0}
